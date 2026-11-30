@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ainions: a personal AI workforce</title>
+<style>
+  body { font: 16px/1.6 system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1rem; color: #222; }
+  h1, h2 { line-height: 1.2; }
+  a { color: #0b57d0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>ainions</h1>
+  <p>A personal AI workforce that runs on your own machine.</p>
+</header>
+<main>
+  <h2>What it is</h2>
+  <p>ainions is a single-user daemon that runs AI workers using agent CLIs you already have, such as Claude Code. Workers have skills, tasks, schedules, connections to other services, memory and approvals, all stored as plain files in a workspace on your computer. A web interface served on localhost manages them.</p>
+
+  <h2 id="privacy">Privacy policy</h2>
+  <p>ainions runs only on the computer of the person who installs it. There is no ainions server, account or analytics.</p>
+  <ul>
+    <li><strong>Google data.</strong> If you connect a Google account, ainions asks Google for access only to the scopes you approve. It uses that access only to do what you ask your workers to do.</li>
+    <li><strong>Storage.</strong> Access and refresh tokens are stored in your operating system's keychain on your own machine. They are never written to workspace files or logs.</li>
+    <li><strong>Sharing.</strong> ainions does not send your Google data to the developer or to any third party. Data you ask a worker to process goes to the AI agent CLI you chose to run (for example Claude Code), under that provider's own terms.</li>
+    <li><strong>Limited use.</strong> Use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</li>
+    <li><strong>Deleting data.</strong> Log out of a connection in ainions to delete its tokens, and revoke access at any time in your <a href="https://myaccount.google.com/permissions">Google Account permissions</a>.</li>
+  </ul>
+  <p>Last updated: 2026-11-30.</p>
+</main>
+</body>
+</html>
